@@ -1,0 +1,157 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+/* header */
+.haut{
+    background-color: rgb(0, 0, 0);
+
+}
+.nav-bar{
+    text-align: center;
+    align-items: center;
+    display: flex;
+    gap: 90px;
+    padding: 25px;
+    margin-left: 300px;
+
+}
+nav a{
+    list-style: none;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 20px;
+}
+nav a:hover{
+    color: turquoise;
+    transform: scale(1.06);
+    transition: 0.8s;
+}
+
+/* landing */
+img{
+    width: 35%;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    border: 5px solid white;
+    
+}
+.sect{
+    width: 80%;
+    margin: auto;
+    transition: 0.5s ease-out;
+    box-shadow: -6px -8px 15px rgb(165, 248, 241) ;
+    border: none;
+    border-radius: 20px;
+    padding-bottom: 20px;
+    transition: 1s;
+}
+.sect:hover{
+    box-shadow: 6px 4px 16px 6px turquoise;
+    scale: 1.01;
+}
+.sect-up{
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+.sect h2{
+    text-align: center;
+    padding-left: -200px;
+    font-weight: bold;
+    font-size: 300%;
+    font-style: oblique;padding: 15px;
+    color: aliceblue;
+}
+.sect p{
+    text-align: center;
+    color: rgb(185, 255, 249);
+    font-size: 19px;
+    padding: 20px;
+}
+.container{
+    padding: 30px;
+    margin-bottom: 150px;
+
+}
+.descript{
+    text-align: center;
+    margin-top: -390px;
+    margin-left: 500px;
+    font-size: 100%;
+}
+.descript h1{
+    color: turquoise;
+}
+.descript h3{
+    color: turquoise;
+    margin-right: 90px;
+}
+.descript span{
+    color: rgb(216, 235, 252);
+}
+.descript span:hover{
+    color: rgb(213, 254, 255);
+}
+.skill h3{
+    text-align: center;
+    color: azure;
+}
+.project-card a{
+    color: white;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+    text-decoration: none;
+    border: 1.4px solid rgb(178, 239, 245);
+  padding-right: 50px;
+  padding-left: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+   border-radius: 30px;
+   font-size: 25px;
+    color: aquamarine;
+
+}
+.project-card a:hover{
+    width: 300px;
+    background: linear-gradient(rgb(35, 35, 35),rgb(43, 43, 60));
+}
+.project-card ul{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    
+}
+/* footer */
+.foot{
+    background-color:rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-top: 2px solid rgb(184, 179, 179);
+}
+.content-foot{
+    flex-wrap: wrap;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+    justify-content: space-evenly;
+    margin-top: -19px;
+}
+svg {
+    padding: 10px;
+    size: 100px;
+    color: white;
+    background: linear-gradient(rgb(175, 212, 226), rgb(64, 65, 71));
+}
+.content-foot a{
+    text-decoration: none;
+    color: aquamarine;
+}
+.content-foot span{
+    text-decoration: underline;
+    
+}
+.content-foot h1{
+    align-items: center;
+}
